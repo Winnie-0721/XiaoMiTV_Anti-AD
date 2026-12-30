@@ -1,0 +1,18 @@
+! Title: XiaoMiTV Anti-AD (balanced)
+! Homepage: https://github.com/Winnie-0721/XiaoMiTV_Anti-AD
+! License: MIT
+! Description: 均衡档（核心广告 + 统计追踪）；||domain^ 会同时匹配所列域名的子域名。
+! Rules count: 11
+! 本文件由 scripts/build.py 自动生成。
+
+||ad.mi.com^
+||ad.xiaomi.com^
+||ad1.xiaomi.com^
+||api.ad.xiaomi.com^
+||data.mistat.xiaomi.com^
+||metok.sys.miui.com^
+||mitv.tracking.miui.com^
+||sdkconfig.ad.xiaomi.com^
+||stat.pandora.xiaomi.com^
+||t7z.cupid.ptqy.gitv.tv^
+||tat.pandora.xiaomi.com^

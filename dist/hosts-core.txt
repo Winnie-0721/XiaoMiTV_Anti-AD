@@ -1,0 +1,17 @@
+# 小米电视去广告 hosts - 保守核心档（仅广告命名域）
+# 本文件由 scripts/build.py 自动生成，请勿直接手改；规则来源见 rules/ 目录。
+# 安全警告：请追加到原有 hosts，切勿整文件覆盖系统 hosts，务必保留原有 localhost 条目。
+# 共 6 个域名，每个域名包含 IPv4 与 IPv6 各一行。
+
+127.0.0.1 ad.mi.com
+::1 ad.mi.com
+127.0.0.1 ad.xiaomi.com
+::1 ad.xiaomi.com
+127.0.0.1 ad1.xiaomi.com
+::1 ad1.xiaomi.com
+127.0.0.1 api.ad.xiaomi.com
+::1 api.ad.xiaomi.com
+127.0.0.1 sdkconfig.ad.xiaomi.com
+::1 sdkconfig.ad.xiaomi.com
+127.0.0.1 t7z.cupid.ptqy.gitv.tv
+::1 t7z.cupid.ptqy.gitv.tv

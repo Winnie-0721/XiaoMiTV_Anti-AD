@@ -1,0 +1,61 @@
+! Title: XiaoMiTV Anti-AD (full)
+! Homepage: https://github.com/Winnie-0721/XiaoMiTV_Anti-AD
+! License: MIT
+! Description: 激进全量档（含高风险混合服务与投屏域，慎用）；||domain^ 会同时匹配所列域名的子域名。
+! Rules count: 54
+! 本文件由 scripts/build.py 自动生成。
+
+||ad.hpplay.cn^
+||ad.mi.com^
+||ad.xiaomi.com^
+||ad1.xiaomi.com^
+||adcdn.hpplay.cn^
+||adeng.hpplay.cn^
+||api.ad.xiaomi.com^
+||api.dianshihome.com^
+||api.hpplay.com.cn^
+||broker.mqtt.pandora.xiaomi.com^
+||bss.pandora.xiaomi.com^
+||cdn.hpplay.com.cn^
+||cloud.hpplay.cn^
+||conf.hpplay.cn^
+||config.kuyun.com^
+||data.mistat.xiaomi.com^
+||de.pandora.xiaomi.com^
+||dvb.pandora.xiaomi.com^
+||file.xmpush.xiaomi.com^
+||fix.hpplay.cn^
+||ftp.hpplay.com.cn^
+||g.dtv.cn.miaozhan.com^
+||gallery.pandora.xiaomi.com^
+||h5.hpplay.com.cn^
+||hotupgrade.hpplay.cn^
+||hpplay.cdn.cibn.cc^
+||image.hpplay.cn^
+||jellyfish.pandora.xiaomi.com^
+||leboapi.hpplay.com.cn^
+||logonext.tv.kuyun.com^
+||metok.sys.miui.com^
+||milink.pandora.xiaomi.com^
+||misc.pandora.xiaomi.com^
+||mishop.pandora.xiaomi.com^
+||mitv.tracking.miui.com^
+||o2o.api.xiaomi.com^
+||pandora.mi.com^
+||pin.hpplay.cn^
+||prime.dianshihome.com^
+||redirect.pandora.xiaomi.com^
+||register.xmpush.xiaomi.com^
+||rp.hpplay.cn^
+||rp.hpplay.com.cn^
+||sdkconfig.ad.xiaomi.com^
+||sl.hpplay.cn^
+||stat.pandora.xiaomi.com^
+||t7z.cupid.ptqy.gitv.tv^
+||tat.pandora.xiaomi.com^
+||tv.weixin.pandora.xiaomi.com^
+||tvapp.hpplay.cn^
+||tvmanager.pandora.xiaomi.com^
+||tvmgr.pandora.xiaomi.com^
+||upgrade.mishop.pandora.xiaomi.com^
+||userapi.hpplay.com.cn^

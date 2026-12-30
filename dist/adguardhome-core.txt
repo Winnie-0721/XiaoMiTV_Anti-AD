@@ -1,0 +1,13 @@
+! Title: XiaoMiTV Anti-AD (core)
+! Homepage: https://github.com/Winnie-0721/XiaoMiTV_Anti-AD
+! License: MIT
+! Description: 保守核心档（仅广告命名域）；||domain^ 会同时匹配所列域名的子域名。
+! Rules count: 6
+! 本文件由 scripts/build.py 自动生成。
+
+||ad.mi.com^
+||ad.xiaomi.com^
+||ad1.xiaomi.com^
+||api.ad.xiaomi.com^
+||sdkconfig.ad.xiaomi.com^
+||t7z.cupid.ptqy.gitv.tv^

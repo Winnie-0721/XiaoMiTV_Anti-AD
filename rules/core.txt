@@ -1,0 +1,11 @@
+# 保守核心组：仅收录用途指向明确的广告域或广告子系统域名。
+# 一行一个域名，必须是纯 ASCII、全小写；以 # 开头的行是注释。
+# @section 小米广告域
+ad.mi.com
+ad.xiaomi.com
+ad1.xiaomi.com
+api.ad.xiaomi.com
+sdkconfig.ad.xiaomi.com
+# @section 第三方视频广告子域
+# cupid 为银河奇异果广告平台子系统命名；仍需按机型抓包确认效果。
+t7z.cupid.ptqy.gitv.tv

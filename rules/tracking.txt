@@ -1,0 +1,8 @@
+# 统计与追踪组：统计、埋点和行为追踪域名，不等于纯广告下发域。
+# 开启后可能减少数据统计或个性化上报，通常不影响内容播放，但需按机型验证。
+# @section 小米统计与追踪域
+stat.pandora.xiaomi.com
+tat.pandora.xiaomi.com
+data.mistat.xiaomi.com
+mitv.tracking.miui.com
+metok.sys.miui.com

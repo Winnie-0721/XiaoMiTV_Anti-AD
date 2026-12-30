@@ -1,0 +1,52 @@
+# 激进可选组：混合业务域、推送通道、第三方历史域和乐播相关域。
+# 警告：本组大量域名并非纯广告域，开启后可能损坏应用商店、登录、消息推送或乐播投屏。
+# 本组只进入 full 档位，不会写入默认的 Hosts / dist/hosts-core.txt。
+# @section 系统 / 商店 / 酷云混合业务域
+bss.pandora.xiaomi.com
+upgrade.mishop.pandora.xiaomi.com
+logonext.tv.kuyun.com
+config.kuyun.com
+mishop.pandora.xiaomi.com
+dvb.pandora.xiaomi.com
+de.pandora.xiaomi.com
+o2o.api.xiaomi.com
+jellyfish.pandora.xiaomi.com
+gallery.pandora.xiaomi.com
+milink.pandora.xiaomi.com
+misc.pandora.xiaomi.com
+tv.weixin.pandora.xiaomi.com
+tvmanager.pandora.xiaomi.com
+tvmgr.pandora.xiaomi.com
+pandora.mi.com
+redirect.pandora.xiaomi.com
+# @section 推送与设备消息通道
+# MQTT 代理和推送注册域被屏蔽后，可能影响设备消息、远程控制或应用推送注册。
+broker.mqtt.pandora.xiaomi.com
+file.xmpush.xiaomi.com
+register.xmpush.xiaomi.com
+# @section 第三方直播与视频历史域
+api.dianshihome.com
+prime.dianshihome.com
+g.dtv.cn.miaozhan.com
+# @section 乐播广告命名候选子域
+adcdn.hpplay.cn
+ad.hpplay.cn
+adeng.hpplay.cn
+# @section 乐播接口 / 配置 / CDN / 升级域（高风险）
+hpplay.cdn.cibn.cc
+userapi.hpplay.com.cn
+leboapi.hpplay.com.cn
+api.hpplay.com.cn
+h5.hpplay.com.cn
+rp.hpplay.cn
+tvapp.hpplay.cn
+pin.hpplay.cn
+sl.hpplay.cn
+rp.hpplay.com.cn
+cdn.hpplay.com.cn
+fix.hpplay.cn
+conf.hpplay.cn
+image.hpplay.cn
+hotupgrade.hpplay.cn
+cloud.hpplay.cn
+ftp.hpplay.com.cn

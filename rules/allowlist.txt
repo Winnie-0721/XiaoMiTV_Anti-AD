@@ -1,0 +1,4 @@
+# 强制白名单：这些域名永远不会出现在生成的屏蔽文件中。
+# build.py 与 CI 会检查本文件和所有屏蔽组没有交集。
+api.io.mi.com
+device.io.mi.com

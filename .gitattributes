@@ -1,0 +1,2 @@
+# 使用 LF 换行，避免 Windows CRLF 影响 hosts 与脚本的一致性检查
+* text=auto eol=lf
